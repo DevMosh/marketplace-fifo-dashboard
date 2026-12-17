@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+analytics.sqlite3
+analytics.sqlite3-*
